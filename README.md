@@ -6,6 +6,10 @@ Unlike an OAuth app, a GitHub App only gets access to the repositories it’s in
 
 <!-- prettier-ignore-start -->
 > [!IMPORTANT]
+
+![Preview](preview.png)
+
+
 > **In most cases, you don’t need this authenticator**. Sveltia CMS supports multiple authentication methods for GitHub and GitLab, so you can choose the one that best suits your needs without having to set up this OAuth client.
 <!-- prettier-ignore-end -->
 
